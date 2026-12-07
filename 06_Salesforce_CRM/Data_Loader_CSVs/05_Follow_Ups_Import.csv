@@ -1,0 +1,101 @@
+FollowUp_ID__c,Onboarding_Application__r:Application_ID__c,Account__r:Customer_ID__c,FollowUp_Owner_ID__c,FollowUp_Created_Date__c,FollowUp_Due_Date__c,FollowUp_Completed_Date__c,FollowUp_Status__c,FollowUp_Channel__c,FollowUp_Purpose__c,FollowUp_Outcome__c,Escalation_Flag__c,Next_Action_Date__c,Last_Updated_Date__c,Customer_Response_Received__c
+FUP001,APP001,CUST001,EMP001,2026-01-12,2026-01-14,2026-01-12,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-01-12,True
+FUP002,APP002,CUST002,EMP002,2026-01-07,2026-01-09,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP003,APP003,CUST003,EMP003,2026-01-11,2026-01-14,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP004,APP004,CUST004,EMP004,2026-05-08,2026-05-12,,Pending,Phone,Additional verification information,Awaiting supporting information,False,2026-05-12,2026-05-09,False
+FUP005,APP005,CUST005,EMP005,2026-01-12,2026-01-16,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP006,APP006,CUST006,EMP006,2026-01-16,2026-01-20,2026-01-18,Completed,Phone,Onboarding progress update,Customer confirmed submitted information,False,,2026-01-19,True
+FUP007,APP007,CUST007,EMP007,2026-01-16,2026-01-18,2026-01-17,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-01-16,True
+FUP008,APP008,CUST008,EMP008,2026-01-20,2026-01-23,2026-01-25,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-01-25,False
+FUP009,APP009,CUST009,EMP009,2026-01-24,2026-01-26,2026-01-25,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-01-24,True
+FUP010,APP010,CUST010,EMP010,2026-01-18,2026-01-22,2026-02-02,Completed,Phone,Request corrected customer documents,No corrected documents received; application marked dropped off,True,,2026-02-02,False
+FUP011,APP011,CUST011,EMP011,2026-02-08,2026-02-10,2026-02-09,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-02-09,True
+FUP012,APP012,CUST012,EMP012,2026-02-03,2026-02-05,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP013,APP013,CUST013,EMP013,2026-02-10,2026-02-12,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP014,APP014,CUST014,EMP014,2026-02-11,2026-02-13,2026-02-12,Completed,Phone,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-02-12,True
+FUP015,APP015,CUST015,EMP015,2026-05-08,2026-05-13,,Pending,Email,Onboarding requirements confirmation,Awaiting onboarding completion,False,2026-05-13,2026-05-09,False
+FUP016,APP016,CUST016,EMP016,2026-02-10,2026-02-12,2026-02-12,Completed,Phone,Application withdrawal confirmation,Customer confirmed withdrawal,False,,2026-02-12,True
+FUP017,APP017,CUST017,EMP017,2026-02-13,2026-02-16,,Overdue,Email,Request additional verification information,Secondary review information pending,True,2026-05-11,2026-05-09,False
+FUP018,APP018,CUST018,EMP018,2026-02-14,2026-02-16,2026-02-15,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-02-15,True
+FUP019,APP019,CUST019,EMP019,2026-02-14,2026-02-17,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-12,2026-05-09,False
+FUP020,APP020,CUST020,EMP020,2026-02-15,2026-02-18,2026-02-17,Completed,Phone,Onboarding progress update,Customer confirmed submitted information,False,,2026-02-17,True
+FUP021,APP021,CUST021,EMP021,2026-02-18,2026-02-20,2026-02-19,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-02-19,True
+FUP022,APP022,CUST022,EMP022,2026-02-13,2026-02-15,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP023,APP023,CUST023,EMP023,2026-02-18,2026-02-20,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP024,APP024,CUST024,EMP024,2026-05-09,2026-05-14,,Pending,Phone,Onboarding progress update,Awaiting onboarding completion,False,2026-05-14,2026-05-09,False
+FUP025,APP025,CUST025,EMP025,2026-05-08,2026-05-12,,Pending,Email,Request additional verification information,Supporting information pending,False,2026-05-12,2026-05-09,False
+FUP026,APP026,CUST026,EMP026,2026-02-23,2026-02-25,2026-02-24,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-02-24,True
+FUP027,APP027,CUST027,EMP027,2026-02-20,2026-02-23,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP028,APP028,CUST028,EMP028,2026-02-22,2026-02-24,2026-02-23,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-02-23,True
+FUP029,APP029,CUST029,EMP029,2026-02-20,2026-02-23,2026-02-28,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-02-28,False
+FUP030,APP030,CUST030,EMP030,2026-02-25,2026-02-28,2026-02-27,Completed,Phone,Onboarding progress update,Customer confirmed submitted information,False,,2026-02-27,True
+FUP031,APP031,CUST031,EMP031,2026-02-28,2026-03-03,2026-03-02,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-02,True
+FUP032,APP032,CUST032,EMP032,2026-02-24,2026-02-26,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP033,APP033,CUST033,EMP033,2026-02-28,2026-03-02,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP034,APP034,CUST034,EMP034,2026-03-01,2026-03-05,,Overdue,Phone,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP035,APP035,CUST035,EMP035,2026-03-01,2026-03-06,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP036,APP036,CUST036,EMP036,2026-03-05,2026-03-07,2026-03-06,Completed,Phone,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-06,True
+FUP037,APP037,CUST037,EMP037,2026-03-03,2026-03-06,,Overdue,Email,Request additional verification information,Secondary review information pending,True,2026-05-12,2026-05-09,False
+FUP038,APP038,CUST038,EMP038,2026-03-03,2026-03-04,2026-03-05,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-03-05,False
+FUP039,APP039,CUST039,EMP039,2026-03-05,2026-03-07,2026-03-06,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-03-05,True
+FUP040,APP040,CUST040,EMP040,2026-03-07,2026-03-10,2026-03-09,Completed,Email,Onboarding progress update,Customer confirmed submitted information,False,,2026-03-09,True
+FUP041,APP041,CUST041,EMP041,2026-03-10,2026-03-12,2026-03-11,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-11,True
+FUP042,APP042,CUST042,EMP042,2026-03-06,2026-03-08,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP043,APP043,CUST043,EMP043,2026-03-11,2026-03-13,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP044,APP044,CUST044,EMP044,2026-05-09,2026-05-14,,Pending,Phone,Onboarding progress update,Awaiting onboarding completion,False,2026-05-14,2026-05-09,False
+FUP045,APP045,CUST045,EMP045,2026-05-08,2026-05-13,,Pending,Email,Request additional verification information,Supporting information pending,False,2026-05-13,2026-05-09,False
+FUP046,APP046,CUST046,EMP046,2026-03-15,2026-03-17,2026-03-16,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-16,True
+FUP047,APP047,CUST047,EMP047,2026-03-16,2026-03-19,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP048,APP048,CUST048,EMP048,2026-03-14,2026-03-16,2026-03-18,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-03-18,False
+FUP049,APP049,CUST049,EMP049,2026-03-15,2026-03-17,2026-03-16,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-03-16,True
+FUP050,APP050,CUST050,EMP050,2026-03-20,2026-03-23,2026-03-22,Completed,Email,Onboarding progress update,Customer confirmed submitted information,False,,2026-03-22,True
+FUP051,APP051,CUST051,EMP051,2026-03-20,2026-03-23,2026-03-22,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-20,True
+FUP052,APP052,CUST052,EMP052,2026-03-16,2026-03-18,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP053,APP053,CUST053,EMP053,2026-03-21,2026-03-23,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP054,APP054,CUST054,EMP054,2026-03-24,2026-03-27,,Overdue,Phone,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP055,APP055,CUST055,EMP055,2026-03-24,2026-03-28,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP056,APP056,CUST056,EMP056,2026-03-25,2026-03-27,2026-03-26,Completed,Phone,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-26,True
+FUP057,APP057,CUST057,EMP057,2026-03-24,2026-03-27,,Overdue,Email,Request additional verification information,Secondary review information pending,True,2026-05-12,2026-05-09,False
+FUP058,APP058,CUST058,EMP058,2026-03-28,2026-03-30,2026-04-02,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-04-02,False
+FUP059,APP059,CUST059,EMP059,2026-03-25,2026-03-28,2026-03-27,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-03-27,True
+FUP060,APP060,CUST060,EMP060,2026-03-30,2026-04-02,,Overdue,Email,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP061,APP061,CUST061,EMP061,2026-03-30,2026-04-01,2026-03-31,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-03-31,True
+FUP062,APP062,CUST062,EMP062,2026-03-26,2026-03-28,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP063,APP063,CUST063,EMP063,2026-03-31,2026-04-02,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP064,APP064,CUST064,EMP064,2026-04-02,2026-04-05,,Overdue,Phone,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP065,APP065,CUST065,EMP065,2026-04-02,2026-04-05,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP066,APP066,CUST066,EMP066,2026-04-04,2026-04-06,2026-04-05,Completed,Phone,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-05,True
+FUP067,APP067,CUST067,EMP067,2026-04-03,2026-04-06,,Overdue,Email,Request additional verification information,Secondary review information pending,True,2026-05-12,2026-05-09,False
+FUP068,APP068,CUST068,EMP068,2026-04-05,2026-04-07,2026-04-09,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-04-09,False
+FUP069,APP069,CUST069,EMP069,2026-04-04,2026-04-07,2026-04-06,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-04-06,True
+FUP070,APP070,CUST070,EMP070,2026-04-07,2026-04-10,,Overdue,Email,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP071,APP071,CUST071,EMP071,2026-04-09,2026-04-11,2026-04-10,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-10,True
+FUP072,APP072,CUST072,EMP072,2026-04-05,2026-04-07,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP073,APP073,CUST073,EMP073,2026-04-10,2026-04-12,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP074,APP074,CUST074,EMP074,2026-05-09,2026-05-14,,Pending,Phone,Onboarding progress update,Awaiting onboarding completion,False,2026-05-14,2026-05-09,False
+FUP075,APP075,CUST075,EMP075,2026-05-09,2026-05-13,,Pending,Email,Request additional verification information,Supporting information pending,False,2026-05-13,2026-05-09,False
+FUP076,APP076,CUST076,EMP076,2026-04-14,2026-04-16,2026-04-15,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-15,True
+FUP077,APP077,CUST077,EMP077,2026-04-15,2026-04-18,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP078,APP078,CUST078,EMP078,2026-04-16,2026-04-18,2026-04-20,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-04-20,False
+FUP079,APP079,CUST079,EMP079,2026-04-15,2026-04-17,2026-04-16,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-04-16,True
+FUP080,APP080,CUST080,EMP080,2026-04-18,2026-04-21,,Overdue,Email,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP081,APP081,CUST081,EMP081,2026-04-19,2026-04-21,2026-04-20,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-20,True
+FUP082,APP082,CUST082,EMP082,2026-04-15,2026-04-17,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP083,APP083,CUST083,EMP083,2026-04-20,2026-04-22,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP084,APP084,CUST084,EMP084,2026-05-09,2026-05-14,,Pending,Phone,Onboarding progress update,Awaiting onboarding completion,False,2026-05-14,2026-05-09,False
+FUP085,APP085,CUST085,EMP085,2026-05-09,2026-05-13,,Pending,Email,Request additional verification information,Supporting information pending,False,2026-05-13,2026-05-09,False
+FUP086,APP086,CUST086,EMP086,2026-04-24,2026-04-26,2026-04-25,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-25,True
+FUP087,APP087,CUST087,EMP087,2026-04-25,2026-04-28,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP088,APP088,CUST088,EMP088,2026-04-26,2026-04-28,2026-04-30,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-04-30,False
+FUP089,APP089,CUST089,EMP089,2026-04-25,2026-04-27,2026-04-26,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-04-26,True
+FUP090,APP090,CUST090,EMP090,2026-04-28,2026-05-01,,Overdue,Email,Onboarding progress update,Customer has not confirmed remaining requirements,False,2026-05-13,2026-05-09,False
+FUP091,APP091,CUST091,EMP091,2026-04-29,2026-05-02,2026-04-30,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-04-30,True
+FUP092,APP092,CUST092,EMP092,2026-04-25,2026-04-27,,Overdue,Email,Request missing mandatory documents,No customer response received,True,2026-05-11,2026-05-09,False
+FUP093,APP093,CUST093,EMP093,2026-04-30,2026-05-02,,Overdue,Email,Verification progress update,Verification update pending,False,2026-05-12,2026-05-09,False
+FUP094,APP094,CUST094,EMP094,2026-05-09,2026-05-14,,Pending,Phone,Onboarding progress update,Awaiting onboarding completion,False,2026-05-14,2026-05-09,False
+FUP095,APP095,CUST095,EMP095,2026-05-03,2026-05-06,2026-05-04,Completed,Email,Onboarding completion confirmation,Customer confirmed onboarding completion,False,,2026-05-04,True
+FUP096,APP096,CUST096,EMP096,2026-05-04,2026-05-07,,Overdue,Email,Request corrected customer document,Corrected document not received,True,2026-05-11,2026-05-09,False
+FUP097,APP097,CUST097,EMP097,2026-05-05,2026-05-08,,Overdue,Email,Request additional verification information,Secondary review information pending,True,2026-05-12,2026-05-09,False
+FUP098,APP098,CUST098,EMP098,2026-05-05,2026-05-07,2026-05-08,Completed,Email,Request outstanding documents,Customer did not respond; application marked dropped off,False,,2026-05-08,False
+FUP099,APP099,CUST099,EMP099,2026-05-05,2026-05-07,2026-05-06,Completed,Phone,Communicate verification decision,Verification rejection communicated,False,,2026-05-06,True
+FUP100,APP100,CUST100,EMP100,2026-05-08,2026-05-13,,Pending,Email,Onboarding progress update,Awaiting onboarding completion,False,2026-05-13,2026-05-09,False
