@@ -1,0 +1,17 @@
+#Mapping values
+#Tue Dec 08 17:00:46 IST 2026
+Account__c=Account__c
+Escalation_Flag__c=Escalation_Flag__c
+FollowUp_Channel__c=Follow_up_Channel__c
+FollowUp_Completed_Date__c=Follow_up_Completed_Date__c
+FollowUp_Created_Date__c=Follow_up_Created_Date__c
+FollowUp_Due_Date__c=Follow_up_Due_Date__c
+FollowUp_ID__c=Follow_up_ID__c
+FollowUp_Outcome__c=Follow_up_Outcome__c
+FollowUp_Owner_ID__c=Follow_up_Owner_ID__c
+FollowUp_Purpose__c=Follow_up_Purpose__c
+FollowUp_Status__c=Follow_up_Status__c
+Last_Updated_Date__c=Last_Updated_Date__c
+Name=Name
+Next_Action_Date__c=Next_Action_Date__c
+Onboarding_Application__c=Onboarding_Application__c

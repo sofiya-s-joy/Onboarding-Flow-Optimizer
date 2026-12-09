@@ -1,0 +1,21 @@
+#Mapping values
+#Tue Dec 08 14:39:08 IST 2026
+Account__c\ =Account__c
+Application_ID__c=Application_ID__c
+Application_Priority__c=Application_Priority__c
+Application_Status__c=Application_Status__c
+Current_Department__c=Current_Department__c
+Dept_A_End_Date__c=Dept_A_End_Date__c
+Dept_A_Start_Date__c=Dept_A_Start_Date__c
+Dept_B_End_Date__c=Dept_B_End_Date__c
+Dept_B_Start_Date__c=Dept_B_Start_Date__c
+Dept_C_End_Date__c=Dept_C_End_Date__c
+Dept_C_Start_Date__c=Dept_C_Start_Date__c
+Drop_Off_Date__c=Drop_Off_Date__c
+Drop_Off_Flag__c=Drop_Off_Flag__c
+Drop_Off_Reason__c=Drop_Off_Reason__c
+Last_Updated_Date__c=Last_Updated_Date__c
+Name=Name
+Onboarding_Completion_Date__c=Onboarding_Completion_Date__c
+Submission_Date__c=Submission_Date__c
+Target_Completion_Date__c=Target_Completion_Date__c

@@ -1,0 +1,14 @@
+#Mapping values
+#Mon Dec 07 23:16:22 IST 2026
+Account_Status__c=Account_Status__c
+Billing_City=BillingCity
+Billing_Country=BillingCountry
+Billing_State=BillingState
+Company_Size__c=Company_Size__c
+Created_Date__c=Created_Date__c
+Customer_ID__c=Customer_ID__c
+Customer_Type__c=Customer_Type__c
+Industry=Industry
+Name=Name
+Phone=Phone
+Website=Website

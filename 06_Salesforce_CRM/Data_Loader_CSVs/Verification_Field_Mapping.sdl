@@ -1,0 +1,18 @@
+#Mapping values
+#Tue Dec 08 16:18:00 IST 2026
+Account__c=Account__c
+Additional_Review_Flag__c=Additional_Review_Flag__c
+Document_Packet__c=Document_Packet__c
+Error_Category__c=Error_Category__c
+Error_Flag__c=Error_Flag__c
+Last_Updated_Date__c=Last_Updated_Date__c
+Name\ =Name
+Onboarding_Application__c=Onboarding_Application__c
+Review_Reason__c=Review_Reason__c
+Verification_Completion_Date__c=Verification_Completion_Date__c
+Verification_ID__c=Verification_ID__c
+Verification_Officer_ID__c=Verification_Officer_ID__c
+Verification_Outcome__c=Verification_Outcome__c
+Verification_Start_Date__c=Verification_Start_Date__c
+Verification_Status__c=Verification_Status__c
+Verification_Type__c=Verification_Type__c
